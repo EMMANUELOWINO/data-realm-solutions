@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Realm Solutions | Data & Research Consultancy</title>
+  <meta name="description" content="Data Realm Solutions provides data collection, analysis, visualization, and M&E services to NGOs, governments, and businesses across Africa." />
+  <meta name="keywords" content="Data analysis, Monitoring and Evaluation, Research consultancy, STATA, R, SPSS, Power BI, NGO data" />
+  <meta name="author" content="Data Realm Solutions" />
+
+  <style>
+    :root {
+      --brown: #3B1D14;
+      --green: #3F6F3A;
+      --cream: #F7F3EF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--brown);
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: var(--cream);
+      border-bottom: 1px solid #ddd;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header img { height: 50px; }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: var(--brown);
+      font-weight: bold;
+    }
+    section {
+      padding: 70px 40px;
+      max-width: 1200px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+    section.visible { opacity: 1; transform: translateY(0); }
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      align-items: center;
+      gap: 40px;
+    }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 20px; }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: var(--brown);
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+    .services, .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    footer {
+      background: var(--brown);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <img src="logo-png.png" alt="Data Realm Solutions Logo" />
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Your Business Decision-Making Partner</h1>
+    <p>We transform complex data into clear, actionable insights for NGOs, governments, and private sector organizations across Africa.</p>
+    <a href="#contact" class="btn">Work With Us</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Data Realm Solutions is a data and research consultancy providing end-to-end services in data collection, statistical analysis, visualization, monitoring & evaluation, and evidence-based decision support. We combine technical expertise with contextual understanding to deliver meaningful insights.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card"><h3>Data Collection</h3><p>Kobo, ODK, SurveyCTO, SurveyMonkey</p></div>
+    <div class="card"><h3>Data Analysis</h3><p>STATA, R, SPSS, Excel</p></div>
+    <div class="card"><h3>Data Visualization</h3><p>Power BI dashboards & reports</p></div>
+    <div class="card"><h3>Research & M&E</h3><p>Baseline, endline, evaluations</p></div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="portfolio">
+    <div class="card"><h3>Health Inequality Study</h3><p>Multi-country inequality analysis using Gini coefficients.</p></div>
+    <div class="card"><h3>NGO M&E Dashboard</h3><p>Donor-focused Power BI reporting system.</p></div>
+    <div class="card"><h3>Community Surveys</h3><p>Household surveys in informal settlements.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p style="text-align:center; margin-bottom:20px;">Let’s discuss how data can drive your decisions.</p>
+
+  <!-- Google Forms alternative: replace action URL -->
+  <form action="https://formsubmit.co/info@datarealmsolutions.com" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Data Realm Solutions. All Rights Reserved.</p>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  sections.forEach(section => observer.observe(section));
+</script>
+</body>
+</html>
